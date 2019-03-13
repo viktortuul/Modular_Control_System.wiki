@@ -5,5 +5,5 @@
 - Known Issues
 
 ## Tutorials
-- Basic Console Usage
+- Executing the modules
 - Parameters
