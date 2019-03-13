@@ -1,7 +1,6 @@
 ##  Overview and Introduction
-- Introduction to the Maplab Framework
+- Introduction to the framework
 - Structure of the framework
-- Related Research
 - FAQ
 - Known Issues
 
