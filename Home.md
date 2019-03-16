@@ -1,9 +1,9 @@
-##  Overview and Introduction
-- Introduction to the framework
-- Structure of the framework
-- FAQ
-- Known Issues
+## Introduction and overview
+- [Introduction to the framework](https://github.com/viktortuul/Modular_Control_System/#Modular_Control_System) 
+- [FAQ](https://github.com/viktortuul/Modular_Control_System/wiki/FAQ) 
+- [Known issues](https://github.com/viktortuul/Modular_Control_System/wiki/Known-Issues) 
 
 ## Tutorials
-- Executing the modules
-- Parameters
+- [Executing the modules](https://github.com/viktortuul/Modular_Control_System/wiki/Executing-the-modules)
+- [Parameters](https://github.com/viktortuul/Modular_Control_System/wiki/Command-line-flags)
+
