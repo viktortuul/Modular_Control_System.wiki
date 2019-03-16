@@ -1,4 +1,4 @@
-This page contains a specification of available command line flags for each module.
+This page contains a specification of available command line flags when executing each module.
 
 ### HMI
 ##### Optional
