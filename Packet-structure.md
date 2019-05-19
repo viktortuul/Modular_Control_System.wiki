@@ -32,12 +32,12 @@ foreach (string item in container)
     ...
 ```
 
-In this way, it is straight forward to identify that e.g. a sensor measurement `yc1` has the value `0.2124234`. One typical operation is to register the received value in the respective key, done automatically with the following command:
+In this way, we can identify that e.g. a sensor measurement `yc1` has the value `0.2124234`. One typical operation is to register the received value in the respective key, done automatically with the following command:
 
 ```C#
 received_packets[key].InsertData(time, value);
 ```
-It is the straight forward to query the latest received sensor measurement and control signals with the commands
+It is then straight forward to query the latest received sensor measurement and control signals with the commands
 ```C#
 double latest_measurement = Convert.ToDouble(received_packets["yc1"].GetLastValue());
 double latest_control_signal = Convert.ToDouble(received_packets["u1"].GetLastValue());
