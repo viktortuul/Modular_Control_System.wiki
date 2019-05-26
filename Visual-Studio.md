@@ -1,0 +1,2 @@
+It is recommended to use the Visual Studio development environment (IDE) for developing C# applications. It can be found at 
+ [https://visualstudio.microsoft.com/downloads/](https://visualstudio.microsoft.com/downloads/)
