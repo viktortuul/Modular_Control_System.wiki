@@ -1,8 +1,8 @@
 This page specifies how controllers are created and triggered, thus showing how new controllers could be added.
 
 ### Files
-- [ControlModule.cs](Controller/Controller/ControlModule.cs) (The main module responsible for communication with other modules and controller management)
-- [PID.cs](Controller/Controller/PID.cs) (A class containing different types of PID-controllers)
+- [ControlModule.cs](https://github.com/viktortuul/Modular_Control_System/blob/master/Controller/Controller/ControlModule.cs) (The main module responsible for communication with other modules and controller management)
+- [PID.cs](https://github.com/viktortuul/Modular_Control_System/blob/master/Controller/Controller/PID.cs) (A class containing different types of PID-controllers)
 
 ### How a new PID-controller is added
 The list `PIDList` in *ControlModule.cs* stores the created PID-controllers. Upon receiving a packet from the *Plant* module with the tag `yc` that has not been received before, a new PID is initialized with
