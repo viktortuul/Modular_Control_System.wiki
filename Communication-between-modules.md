@@ -1,4 +1,4 @@
-This page covers the general procedure of sending and receiving packets between the modules. The classes and methods used for UDP communication are found in [Communication.cc](Communication/Communication/Communication.cs) and are used by each module.
+This page covers the general procedure of sending and receiving packets between the modules. The classes and methods used for UDP communication are found in [Communication.cc](https://github.com/viktortuul/Modular_Control_System/blob/master/Communication/Communication/Communication.cs) and are used by each module.
 
 ### Sending packets
 Each module has at least one *Sender* method that runs on its own thread. For example, the thread that sends packets to the Plant module from the Controller module ([see here](https://github.com/viktortuul/Modular_Control_System/blob/1c46e3bbadf4303d3ec656b62a13aab21c3ed863/Controller/Controller/ControlModule.cs#L128-L151)) is the following method:
