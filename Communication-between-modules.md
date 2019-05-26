@@ -1,7 +1,7 @@
 This page covers the general procedure of sending and receiving packets between the modules. The methods used for UDP communication are found in **Communication.cc** and are used by each module.
 
 ### Sending packets
-Each module has at least one *Sender* method that runs on its own thread. For example, the thread that sends packets to the HMI module from the Controller module is the following method:
+Each module has at least one *Sender* method that runs on its own thread. For example, [the thread that sends packets to the Plant module from the Controller module](https://github.com/viktortuul/Modular_Control_System/blob/1c46e3bbadf4303d3ec656b62a13aab21c3ed863/Controller/Controller/ControlModule.cs#L128-L151) is the following method:
 ```C#
 static public void SenderPlant(string IP, int port)
 ```
@@ -17,7 +17,7 @@ Sender.Send(message);
 ```
 
 ### Receiving packets
-Similarly to the *Sender*, a packet *Listener* also runs on its own thread. The thread in the Control module that listens to packets sent from the Plant module is 
+Similarly to the *Sender*, a packet *Listener* also runs on its own thread. The [thread in the Control module that listens to packets sent from the Plant module](https://github.com/viktortuul/Modular_Control_System/blob/1c46e3bbadf4303d3ec656b62a13aab21c3ed863/Controller/Controller/ControlModule.cs#L153-L177) is 
 ```C#
 public static void ListenerPlant(string IP, int port)
 ```
