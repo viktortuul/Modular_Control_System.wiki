@@ -1,6 +1,6 @@
 ## Introduction and overview
 - [Introduction to the framework](https://github.com/viktortuul/Modular_Control_System/#Modular_Control_System) 
-- [FAQ](https://github.com/viktortuul/Modular_Control_System/wiki/FAQ) 
+- [Q&A](https://github.com/viktortuul/Modular_Control_System/wiki/Q&A) 
 - [Known issues](https://github.com/viktortuul/Modular_Control_System/wiki/Known-Issues) 
 
 ## Tutorials
