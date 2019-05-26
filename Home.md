@@ -8,5 +8,6 @@
 - [Command line flags](https://github.com/viktortuul/Modular_Control_System/wiki/Command-line-flags)
 
 ## Development Guidelines
+- [Visual Studio](https://github.com/viktortuul/Modular_Control_System/wiki/Visual-Studio)
 - [Packet structure](https://github.com/viktortuul/Modular_Control_System/wiki/Packet-structure)
 - [Controller](https://github.com/viktortuul/Modular_Control_System/wiki/Controller)
