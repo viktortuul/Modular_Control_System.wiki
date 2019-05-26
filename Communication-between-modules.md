@@ -1,4 +1,4 @@
-This page covers the general procedure of sending and receiving packets between the modules. The methods used for UDP communication are found in **Communication.cc** and are used by each module.
+This page covers the general procedure of sending and receiving packets between the modules. The classes and methods used for UDP communication are found in [Communication.cc](Communication/Communication/Communication.cs) and are used by each module.
 
 ### Sending packets
 Each module has at least one *Sender* method that runs on its own thread. For example, the thread that sends packets to the Plant module from the Controller module ([see here](https://github.com/viktortuul/Modular_Control_System/blob/1c46e3bbadf4303d3ec656b62a13aab21c3ed863/Controller/Controller/ControlModule.cs#L128-L151)) is the following method:
@@ -6,12 +6,12 @@ Each module has at least one *Sender* method that runs on its own thread. For ex
 static public void SenderPlant(string IP, int port)
 ```
 
-Here `IP` and `port` refer to the end-point IP and port (of the Plant module in this case). A *Sender* object is initialized in the *SenderPlant* method and is specified with the end-point address. 
+Here `IP` and `port` refer to the end-point IP and port (of the Plant module in this case). A *Sender* object is initialized in the *SenderPlant* method and is specified with the end-point address:
 ```C#
 Client Sender = new Client(IP, port);
 ```
-and a message is sent with the *Send()* method according to
 
+A message is sent with the *Send()* method according to
 ```C#
 Sender.Send(message);           
 ```
@@ -30,7 +30,7 @@ and the *Listen()* method waits for a new packet to be received
 ```C#
  Listener.Listen();
 ```
-Upon receiving a new packet, it is queried with the *getMessage()* method according to
+Upon receiving a new packet, it can be queried with the *getMessage()* method
 ```C#
 Listener.getMessage()
 ```
