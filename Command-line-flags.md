@@ -44,7 +44,7 @@ Currently, two models of physical processes are available:
 ### Channel
 ##### Required
 ```C#
-port_receive=<Port>                  // the channel modules listens 
+port_receive=<Port>                  // the channel modules listens on packets sent from any IP on this port
 ```
 ##### Optional
 A default drop-out model can be specified by entering either of the models below
