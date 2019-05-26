@@ -1,2 +1,1 @@
-### Computational resources
-The framework is computationally light-weight apart from the plotting process. Thus, when running the framework with multiple modules on a single computer, it might be preferable to minimize the GUI windows that are not used in order to mitigate eventual lag.
+-
