@@ -34,7 +34,8 @@ model=<model type>:<model parameters>
 ##### Optional
 ```C#
 channel_controller=<IP>:<Port>
-log=<mode> // {true, false}
+log=<mode>                     // {true, false}
+log_file_name=<label>          // the label is added to the default log text file name
 ```
 ##### Specification
 Currently, two models of physical processes are available:
