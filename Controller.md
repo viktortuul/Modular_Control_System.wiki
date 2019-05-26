@@ -5,13 +5,12 @@ This page specifies how controllers are created and triggered, thus showing how 
 - **PID.cs** (A class containing different types of PID-controllers)
 
 ### How a new PID-controller is added
-The list `PIDList` stores the created PID-controllers. Upon receiving a packet from the *Plant* module with the tag `yc` that has not been received before, a new PID is initialized according to  
+The list `PIDList` in *ControlModule.cs* stores the created PID-controllers. Upon receiving a packet from the *Plant* module with the tag `yc` that has not been received before, a new PID is initialized according to  
 
 ```C#
 PIDList.Add(new PID(controller_type, u_saturation));
 ```
-
-Note: Recall that a message with the tag `yc` refers to a sensor measurement from a controlled state, thus a new controller is initialized.
+Note: A message with the tag `yc` refers to a sensor measurement from a controlled state, thus a new controller is initialized.
 
 ### How the PID-controllers are updated
 A call on the method
@@ -33,4 +32,4 @@ The following method (located in *PID.cs*) is called to calculate a new control 
 ```C#
 ComputeControlSignal(double r, double y, bool new_actuator_flag, double actuator_position)
 ```
-The `controller_type` parameter ensures that the correct PID-algorithm is triggered.
+The `controller_type` parameter stored in the PID object ensures that the correct PID-algorithm is triggered.
