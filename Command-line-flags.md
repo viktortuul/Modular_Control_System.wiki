@@ -1,5 +1,14 @@
 This page contains a specification of available command line flags when executing each module.
 
+### Editing and adding new arguments
+Command line arguments can be edited and added in the following parts of the code for each module:
+- [HMI](https://github.com/viktortuul/Modular_Control_System/blob/1c46e3bbadf4303d3ec656b62a13aab21c3ed863/HMI/HMI/HMI.cs#L291-L320)
+- [Control](https://github.com/viktortuul/Modular_Control_System/blob/1c46e3bbadf4303d3ec656b62a13aab21c3ed863/Controller/Controller/ControlModule.cs#L347-L388)
+- [Plant](https://github.com/viktortuul/Modular_Control_System/blob/1c46e3bbadf4303d3ec656b62a13aab21c3ed863/Model_GUI/Model_GUI/ModelGUI.cs#L329-L391)
+- [Channel](https://github.com/viktortuul/Modular_Control_System/blob/1c46e3bbadf4303d3ec656b62a13aab21c3ed863/Channel_GUI/Channel_GUI/ChannelGUI.cs#L267-L299)
+
+The parsing of the command line arguments is performed according to [this](https://github.com/viktortuul/Modular_Control_System/blob/1c46e3bbadf4303d3ec656b62a13aab21c3ed863/GlobalComponents/GlobalComponents/GlobalComponents.cs#L171-L202) procedure.
+
 ### HMI
 ##### Optional
 ```C#
