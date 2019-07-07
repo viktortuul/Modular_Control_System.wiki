@@ -1,4 +1,6 @@
 # Deployment - Testbed Evaluation of DoS Attack
+This page shows how to replicate the results from a published short paper (`cite here`). The paper evaluates the performance of different types of PID-controllers under DoS attacks.
+
 ### Prerequisites
 * A computer running Windows
 * .NET framework installed (in order to be able to execute the .exe files)
