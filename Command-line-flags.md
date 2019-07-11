@@ -65,5 +65,5 @@ bernoulli=<P(pass)>                  // bernoulli drop-out model
 
 ## Flag descriptions
 #### log
-The log argument enables or disables logging for the Control and Plant modules. When the modules are running with `log=true`, each packet sent by the Control module and each packet received by the Plant module is logged in separate log files. They can then be used by the Matlab script **compare_logs.m** or **plot_log.m** to analyze the data.
+The log argument enables or disables logging for the Control and Plant modules. When the modules are running with `log=true`, each packet sent by the Control module and each packet received by the Plant module is logged in separate log files. They can then be used by the Matlab script [plot_log_single.m](https://github.com/viktortuul/Modular_Control_System/blob/master/Matlab/Plotting/plot_log_single.m) or [plot_log_multi.m](https://github.com/viktortuul/Modular_Control_System/blob/master/Matlab/Plotting/plot_log_multi.m) to analyze the data.
 
