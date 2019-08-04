@@ -1,5 +1,6 @@
 ## Introduction and overview
 - [Introduction to the framework](https://github.com/viktortuul/Modular_Control_System/#Modular_Control_System) 
+- [Modules](https://github.com/viktortuul/Modular_Control_System/wiki/Modules)
 
 ## Tutorials
 - [Executing the modules](https://github.com/viktortuul/Modular_Control_System/wiki/Executing-the-modules)
